@@ -1,0 +1,21 @@
+# Compiled object files
+*.o
+*.obj
+*.gch
+
+# Specific compiled binary executables
+client/client
+server/server
+
+# Generic executable patterns
+*.exe
+a.exe
+playtime.exe
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Database / raw credentials
+passwords.csv
+*.csv
